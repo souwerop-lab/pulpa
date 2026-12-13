@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Order takeaway | Pulpa Lisbon</title>
+<link rel="canonical" href="https://souwerop-lab.github.io/pulpa/order.html">
+<meta name="description" content="Order Pulpa smoothie bowls, juice and breakfast for takeaway in Lisbon: review your basket, choose a pickup time and confirm. Demo project: nothing is charged or sent.">
+<meta name="theme-color" content="#B8456B">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://souwerop-lab.github.io/pulpa/order.html">
+<meta property="og:site_name" content="Pulpa">
+<meta property="og:title" content="Order takeaway | Pulpa Lisbon">
+<meta property="og:description" content="Order Pulpa smoothie bowls, juice and breakfast for takeaway in Lisbon: review your basket, choose a pickup time and confirm. Demo project: nothing is charged or sent.">
+<meta property="og:image" content="https://souwerop-lab.github.io/pulpa/assets/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta property="og:locale" content="en_US">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preload" href="assets/fonts/manrope.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/leaguegothic.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/site.css?v=mxm4ga6a">
+</head>
+<body data-page="order" data-theme="blue">
+<a class="skip" href="#main">Skip to content</a>
+<div class="band">
+<header class="top">
+  <a class="logo" href="index.html" aria-label="Pulpa home"><svg viewBox="0 0 170 82" aria-hidden="true"><g stroke="#fff" stroke-width="3.2" stroke-linecap="round"><path d="M18 22 L11 15M33 13 L31 4M52 12 L56 3M70 17 L78 10M108 72 L101 79M128 70 L131 79M147 64 L155 70"/></g><text x="4" y="58" transform="rotate(-5 80 50)" font-family="Kaushan Script,cursive" font-size="40" fill="#fff">Pulpa</text></svg></a>
+  <nav class="nav" aria-label="Main"><a href="index.html">Home</a><a href="menu.html">Menu</a><a href="about.html">Story</a><a href="visit.html">Visit</a><a href="build.html">Build</a></nav>
+  <div class="icons"><a class="ic user" href="club.html" aria-label="Pulpa Club"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4.5 20c1.2-3.6 4-5.5 7.5-5.5s6.3 1.9 7.5 5.5"/></svg></a><a class="ic cart" href="order.html" aria-label="Order, 0 items" data-cart aria-current="page"><svg viewBox="0 0 24 24"><path d="M3.5 9h17l-1.6 10.2a1.5 1.5 0 0 1-1.5 1.3H6.6a1.5 1.5 0 0 1-1.5-1.3z"/><path d="M8 9l2.5-5M16 9l-2.5-5M9 13v4M12 13v4M15 13v4"/></svg><span class="badge" data-badge hidden>0</span></a></div>
+</header>
+<div class="hd"><h1>Your order</h1><p>Choose a pickup time and pay at the counter. This is a demo: nothing is charged or sent.</p></div>
+<img class="bowl-deco" src="assets/img/hero-ruby.webp" alt="" width="740" height="636" decoding="async">
+</div>
+<main id="main">
+<section class="sec"><div class="wrap" data-order>
+  <div data-empty class="ok-panel" hidden><h2>Your basket is empty</h2><p class="lede">Add a bowl, a juice or breakfast and it will show up here.</p><p><a class="btn" href="menu.html">See the menu</a> <a class="btn ghost" href="build.html">Build a bowl</a></p></div>
+  <div class="order" data-filled hidden>
+    <div>
+      <h2>Basket</h2>
+      <ul class="lines" data-lines></ul>
+      <h2 style="margin-top:44px">Pickup time</h2>
+      <p class="note" data-slot-note></p>
+      <div class="slots" data-slots role="group" aria-label="Pickup time"></div>
+      <p class="field bad" style="margin:8px 0 0" data-slot-err hidden><span class="err" style="display:block">Choose a pickup time.</span></p>
+    </div>
+    <form class="form" data-order-form novalidate>
+      <h2>Your details</h2>
+      <div class="field"><label for="o-name">Name</label><input id="o-name" name="name" maxlength="60" autocomplete="name" required><p class="err">Enter your name (at least 2 letters).</p></div>
+      <div class="f2">
+        <div class="field"><label for="o-phone">Phone</label><input id="o-phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" placeholder="+351 912 345 678" required><p class="err">Enter a phone number with 9 to 15 digits.</p></div>
+        <div class="field"><label for="o-email">Email</label><input id="o-email" name="email" type="email" autocomplete="email" placeholder="you@example.com" required><p class="err">Enter a valid email, like name@example.com.</p></div>
+      </div>
+      <div class="field"><label for="o-note">Note for the kitchen (optional)</label><textarea id="o-note" name="note" maxlength="200" placeholder="No peanuts, please"></textarea></div>
+      <div class="totals"><dl data-totals></dl></div>
+      <p class="small muted">Pay at the counter by card or cash when you collect. Prices include VAT. Pickup only, there is no delivery.</p>
+      <button class="btn" type="submit">Place order</button>
+      <p class="small muted" style="margin:0">Demo: nothing is sent or charged.</p>
+    </form>
+  </div>
+  <div class="ok-panel" data-done hidden aria-live="polite">
+    <div class="ok-mark"><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></div>
+    <h2>Order <span data-oid>PL-0000</span> is in</h2>
+    <p class="lede" data-done-msg></p>
+    <ul class="lines" data-done-lines style="margin:20px 0"></ul>
+    <p class="small muted">Demo: nothing was sent or charged. Need to change something? Start again, it takes a minute.</p>
+    <p><button class="btn ink" type="button" data-again>Start a new order</button> <a class="btn ghost" href="visit.html">How to find us</a></p>
+  </div>
+</div></section>
+</main>
+<footer class="foot"><div class="wrap">
+  <div class="cols4">
+    <div><a class="logo" href="index.html" aria-label="Pulpa home"><svg viewBox="0 0 170 82" aria-hidden="true"><g stroke="#fff" stroke-width="3.2" stroke-linecap="round"><path d="M18 22 L11 15M33 13 L31 4M52 12 L56 3M70 17 L78 10M108 72 L101 79M128 70 L131 79M147 64 L155 70"/></g><text x="4" y="58" transform="rotate(-5 80 50)" font-family="Kaushan Script,cursive" font-size="40" fill="#fff">Pulpa</text></svg></a><p>Bowls, juice and breakfast in Lisbon.</p></div>
+    <div><h4>Visit</h4><p>Rua das Flores 28<br>1200-195 Lisbon, Portugal</p><p>Mon – Fri 07:30 – 17:00<br>Sat – Sun 08:30 – 16:00</p></div>
+    <div><h4>Eat</h4><a href="menu.html">Menu</a><a href="build.html">Build your bowl</a><a href="order.html">Order takeaway</a><a href="visit.html#book">Book a table</a></div>
+    <div><h4>Pulpa</h4><a href="about.html">Our story</a><a href="club.html">Pulpa Club</a><a href="legal.html#privacy">Privacy</a><a href="legal.html#terms">Terms</a><a href="legal.html#cookies">Cookies</a><button class="linkbtn" type="button" data-consent-open>Cookie settings</button><a href="mailto:hello@pulpa.example">hello@pulpa.example</a></div>
+  </div>
+  <p class="demo">Demo project. The company is fictional.</p>
+</div></footer><div class="consent" role="dialog" aria-labelledby="consent-t" data-consent-bar hidden><p id="consent-t"><strong>Cookies.</strong> The site works without them. Maps and other embedded content come from Google and set their own cookies. <a href="legal.html#cookies">Details</a></p><div class="consent-b"><button class="btn ghost sm" type="button" data-consent="necessary">Necessary only</button><button class="btn sm" type="button" data-consent="all">Accept all</button></div></div><div class="toast" role="status" aria-live="polite" data-toast></div>
+<script src="assets/site.js?v=mxm4ga6a" defer></script>
+</body>
+</html>

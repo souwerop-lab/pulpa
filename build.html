@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Build your own smoothie bowl | Pulpa Lisbon</title>
+<link rel="canonical" href="https://souwerop-lab.github.io/pulpa/build.html">
+<meta name="description" content="Build your own smoothie bowl at Pulpa Lisbon: choose a base and up to six toppings, see the bowl and the price change live, then order for takeaway. Demo project, fictional company.">
+<meta name="theme-color" content="#B8456B">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://souwerop-lab.github.io/pulpa/build.html">
+<meta property="og:site_name" content="Pulpa">
+<meta property="og:title" content="Build your own smoothie bowl | Pulpa Lisbon">
+<meta property="og:description" content="Build your own smoothie bowl at Pulpa Lisbon: choose a base and up to six toppings, see the bowl and the price change live, then order for takeaway. Demo project, fictional company.">
+<meta property="og:image" content="https://souwerop-lab.github.io/pulpa/assets/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta property="og:locale" content="en_US">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preload" href="assets/fonts/manrope.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/leaguegothic.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/site.css?v=mxm4ga6a">
+</head>
+<body data-page="build" data-theme="kiwi">
+<a class="skip" href="#main">Skip to content</a>
+<div class="band">
+<header class="top">
+  <a class="logo" href="index.html" aria-label="Pulpa home"><svg viewBox="0 0 170 82" aria-hidden="true"><g stroke="#fff" stroke-width="3.2" stroke-linecap="round"><path d="M18 22 L11 15M33 13 L31 4M52 12 L56 3M70 17 L78 10M108 72 L101 79M128 70 L131 79M147 64 L155 70"/></g><text x="4" y="58" transform="rotate(-5 80 50)" font-family="Kaushan Script,cursive" font-size="40" fill="#fff">Pulpa</text></svg></a>
+  <nav class="nav" aria-label="Main"><a href="index.html">Home</a><a href="menu.html">Menu</a><a href="about.html">Story</a><a href="visit.html">Visit</a><a href="build.html" aria-current="page">Build</a></nav>
+  <div class="icons"><a class="ic user" href="club.html" aria-label="Pulpa Club"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4.5 20c1.2-3.6 4-5.5 7.5-5.5s6.3 1.9 7.5 5.5"/></svg></a><a class="ic cart" href="order.html" aria-label="Order, 0 items" data-cart><svg viewBox="0 0 24 24"><path d="M3.5 9h17l-1.6 10.2a1.5 1.5 0 0 1-1.5 1.3H6.6a1.5 1.5 0 0 1-1.5-1.3z"/><path d="M8 9l2.5-5M16 9l-2.5-5M9 13v4M12 13v4M15 13v4"/></svg><span class="badge" data-badge hidden>0</span></a></div>
+</header>
+<div class="hd"><h1>Build your bowl</h1><p>Pick a base, then up to 6 toppings. The first 3 are included in €8.90, each extra one is €1.00.</p></div>
+<img class="bowl-deco" src="assets/img/hero-kiwi.webp" alt="" width="740" height="636" decoding="async">
+</div>
+<main id="main">
+<section class="sec"><div class="wrap build" data-build data-base="8.9" data-incl="3" data-extra="1" data-large="2.5" data-max="6">
+  <div class="stage" data-stage>
+    <div class="preview" data-preview aria-label="Preview of your bowl" role="img"><img class="base" data-base-img src="assets/img/base-kiwi.webp" alt="" width="490" height="418"></div>
+    <div class="sum"><span class="t" data-title>Kiwi bowl</span><span class="pr" data-price>€8.90</span><p class="meta" data-meta role="status" aria-live="polite"></p></div>
+  </div>
+  <div class="steps">
+    <fieldset><legend>1. Base</legend>
+      <div class="bases"><button class="basebtn" type="button" data-base-id="ruby" data-name="Raspberry + acai" data-kcal="190" data-theme="ruby" aria-pressed="false"><img src="assets/img/base-ruby.webp" alt="" width="394" height="339"><span>Raspberry + acai</span></button><button class="basebtn" type="button" data-base-id="kiwi" data-name="Kiwi + spinach" data-kcal="170" data-theme="kiwi" aria-pressed="true"><img src="assets/img/base-kiwi.webp" alt="" width="394" height="339"><span>Kiwi + spinach</span></button><button class="basebtn" type="button" data-base-id="blue" data-name="Blueberry + banana" data-kcal="200" data-theme="blue" aria-pressed="false"><img src="assets/img/base-blue.webp" alt="" width="394" height="339"><span>Blueberry + banana</span></button></div></fieldset>
+    <fieldset><legend>2. Size</legend>
+      <div class="seg" role="group" aria-label="Size"><button type="button" data-size="regular" aria-pressed="true">Regular 450 ml</button><button type="button" data-size="large" aria-pressed="false">Large +€2.50</button></div></fieldset>
+    <fieldset><legend>3. Toppings <span class="muted" data-count style="font-weight:600">0 of 6</span></legend>
+      <div class="tops"><button class="topbtn" type="button" data-top="banana" data-name="Banana" data-kcal="45" aria-pressed="false"><img src="assets/img/top-banana.webp" alt="" width="58" height="58" loading="lazy"><span>Banana</span></button><button class="topbtn" type="button" data-top="strawberry" data-name="Strawberry" data-kcal="25" aria-pressed="false"><img src="assets/img/top-strawberry.webp" alt="" width="58" height="58" loading="lazy"><span>Strawberry</span></button><button class="topbtn" type="button" data-top="blueberry" data-name="Blueberry" data-kcal="30" aria-pressed="false"><img src="assets/img/top-blueberry.webp" alt="" width="58" height="58" loading="lazy"><span>Blueberry</span></button><button class="topbtn" type="button" data-top="raspberry" data-name="Raspberry" data-kcal="25" aria-pressed="false"><img src="assets/img/top-raspberry.webp" alt="" width="58" height="58" loading="lazy"><span>Raspberry</span></button><button class="topbtn" type="button" data-top="granola" data-name="Granola" data-kcal="80" aria-pressed="false"><img src="assets/img/top-granola.webp" alt="" width="58" height="58" loading="lazy"><span>Granola</span></button><button class="topbtn" type="button" data-top="coconut" data-name="Coconut" data-kcal="60" aria-pressed="false"><img src="assets/img/top-coconut.webp" alt="" width="58" height="58" loading="lazy"><span>Coconut</span></button><button class="topbtn" type="button" data-top="chia" data-name="Chia" data-kcal="45" aria-pressed="false"><img src="assets/img/top-chia.webp" alt="" width="58" height="58" loading="lazy"><span>Chia</span></button><button class="topbtn" type="button" data-top="kiwi" data-name="Kiwi" data-kcal="30" aria-pressed="false"><img src="assets/img/top-kiwi.webp" alt="" width="58" height="58" loading="lazy"><span>Kiwi</span></button><button class="topbtn" type="button" data-top="mango" data-name="Mango" data-kcal="40" aria-pressed="false"><img src="assets/img/top-mango.webp" alt="" width="58" height="58" loading="lazy"><span>Mango</span></button><button class="topbtn" type="button" data-top="almond" data-name="Almonds" data-kcal="70" aria-pressed="false"><img src="assets/img/top-almond.webp" alt="" width="58" height="58" loading="lazy"><span>Almonds</span></button><button class="topbtn" type="button" data-top="cacao" data-name="Cacao nibs" data-kcal="55" aria-pressed="false"><img src="assets/img/top-cacao.webp" alt="" width="58" height="58" loading="lazy"><span>Cacao nibs</span></button><button class="topbtn" type="button" data-top="pumpkin" data-name="Pumpkin seeds" data-kcal="65" aria-pressed="false"><img src="assets/img/top-pumpkin.webp" alt="" width="58" height="58" loading="lazy"><span>Pumpkin seeds</span></button></div>
+      <p class="hint" data-hint>Tap a topping to add it, tap again to remove.</p><p class="hint">Menu bowls come with a set of four or five toppings at a fixed price, so they cost less than building the same bowl.</p></fieldset>
+    <div class="buybar" data-buybar><div><span class="muted small">Your bowl</span><br><b data-bar-price class="price">€8.90</b></div><button class="btn" type="button" data-build-add>Add to order</button></div>
+    <p class="small muted" data-build-added hidden><a class="btn sm" href="order.html">Go to your order</a> &nbsp;Pickup only, pay at the counter. Or build another one.</p>
+  </div>
+</div></section>
+<section class="sec soft"><div class="wrap"><div class="cat-h"><h2>Prefer one of ours?</h2><a class="btn ghost sm" href="menu.html">See the menu</a></div><div class="grid"><article class="card" data-tags="vegan" data-cat="Bowls" data-theme="ruby">
+  <div class="ph"><img src="assets/img/dish-ruby.webp" alt="Ruby Bowl: Raspberry, acai, banana, granola" width="800" height="800" loading="lazy" decoding="async"></div>
+  <div class="body"><ul class="tags"><li class="tag">Vegan</li></ul><h3><a href="dish-ruby.html">Ruby Bowl</a></h3><p class="sub">Raspberry, acai, banana, granola</p>
+  <div class="foot2"><span class="price">€9.50</span><button class="add" type="button" data-add data-id="ruby" data-name="Ruby Bowl" data-price="9.5" data-img="dish-ruby" aria-label="Add Ruby Bowl to order"><svg viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg></button></div></div>
+</article>
+<article class="card" data-tags="vegan gluten-free" data-cat="Bowls" data-theme="kiwi">
+  <div class="ph"><img src="assets/img/dish-kiwi.webp" alt="Kiwi Glow Bowl: Kiwi, spinach, pineapple, pumpkin seed" width="800" height="800" loading="lazy" decoding="async"></div>
+  <div class="body"><ul class="tags"><li class="tag">Vegan</li><li class="tag">Gluten-free</li></ul><h3><a href="dish-kiwi.html">Kiwi Glow Bowl</a></h3><p class="sub">Kiwi, spinach, pineapple, pumpkin seed</p>
+  <div class="foot2"><span class="price">€9.90</span><button class="add" type="button" data-add data-id="kiwi" data-name="Kiwi Glow Bowl" data-price="9.9" data-img="dish-kiwi" aria-label="Add Kiwi Glow Bowl to order"><svg viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg></button></div></div>
+</article>
+<article class="card" data-tags="vegan protein gluten-free" data-cat="Bowls" data-theme="blue">
+  <div class="ph"><img src="assets/img/dish-blue.webp" alt="Blue Hour Bowl: Blueberry, banana, almond, hemp" width="800" height="800" loading="lazy" decoding="async"></div>
+  <div class="body"><ul class="tags"><li class="tag">Vegan</li><li class="tag">Protein</li><li class="tag">Gluten-free</li></ul><h3><a href="dish-blue.html">Blue Hour Bowl</a></h3><p class="sub">Blueberry, banana, almond, hemp</p>
+  <div class="foot2"><span class="price">€10.50</span><button class="add" type="button" data-add data-id="blue" data-name="Blue Hour Bowl" data-price="10.5" data-img="dish-blue" aria-label="Add Blue Hour Bowl to order"><svg viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg></button></div></div>
+</article></div></div></section>
+</main>
+<footer class="foot"><div class="wrap">
+  <div class="cols4">
+    <div><a class="logo" href="index.html" aria-label="Pulpa home"><svg viewBox="0 0 170 82" aria-hidden="true"><g stroke="#fff" stroke-width="3.2" stroke-linecap="round"><path d="M18 22 L11 15M33 13 L31 4M52 12 L56 3M70 17 L78 10M108 72 L101 79M128 70 L131 79M147 64 L155 70"/></g><text x="4" y="58" transform="rotate(-5 80 50)" font-family="Kaushan Script,cursive" font-size="40" fill="#fff">Pulpa</text></svg></a><p>Bowls, juice and breakfast in Lisbon.</p></div>
+    <div><h4>Visit</h4><p>Rua das Flores 28<br>1200-195 Lisbon, Portugal</p><p>Mon – Fri 07:30 – 17:00<br>Sat – Sun 08:30 – 16:00</p></div>
+    <div><h4>Eat</h4><a href="menu.html">Menu</a><a href="build.html">Build your bowl</a><a href="order.html">Order takeaway</a><a href="visit.html#book">Book a table</a></div>
+    <div><h4>Pulpa</h4><a href="about.html">Our story</a><a href="club.html">Pulpa Club</a><a href="legal.html#privacy">Privacy</a><a href="legal.html#terms">Terms</a><a href="legal.html#cookies">Cookies</a><button class="linkbtn" type="button" data-consent-open>Cookie settings</button><a href="mailto:hello@pulpa.example">hello@pulpa.example</a></div>
+  </div>
+  <p class="demo">Demo project. The company is fictional.</p>
+</div></footer><div class="consent" role="dialog" aria-labelledby="consent-t" data-consent-bar hidden><p id="consent-t"><strong>Cookies.</strong> The site works without them. Maps and other embedded content come from Google and set their own cookies. <a href="legal.html#cookies">Details</a></p><div class="consent-b"><button class="btn ghost sm" type="button" data-consent="necessary">Necessary only</button><button class="btn sm" type="button" data-consent="all">Accept all</button></div></div><div class="toast" role="status" aria-live="polite" data-toast></div>
+<script src="assets/site.js?v=mxm4ga6a" defer></script>
+</body>
+</html>

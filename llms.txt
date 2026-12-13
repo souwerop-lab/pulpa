@@ -1,0 +1,45 @@
+# Pulpa
+
+> Demo project: Pulpa, a fictional healthy-food cafe in Lisbon. Build your own smoothie bowl, order takeaway and book a breakfast table. The company is fictional.
+
+## About
+
+Fictional demo cafe in Lisbon serving smoothie bowls, cold-pressed juice and breakfast.
+
+- Location: Rua das Flores 28, Lisbon, Lisboa, 1200-195, PT
+- Area served: Lisbon, Chiado
+- Opening hours: Mo-Fr 07:30-17:00, Sa-Su 08:30-16:00
+- Price range: €€
+
+## Services and prices
+
+- Smoothie bowl: Raspberry, kiwi or blueberry base with fresh fruit and granola. — 9.5 EUR
+- Build your own bowl: Pick a base and up to six toppings; the picture and price update. — from 8.9 EUR
+- Cold-pressed juice: 330 ml bottles, pressed every morning. — 4.8 EUR
+
+## Contact
+
+- Email: hello@pulpa.example
+- Phone: +351 210 000 000
+- Address: Rua das Flores 28, Lisbon, Lisboa, 1200-195, PT
+
+## Pages
+
+- [Home](https://souwerop-lab.github.io/pulpa/): Pulpa — smoothie bowls, cold-pressed juice and breakfast in Lisbon
+- [Our story | Pulpa Lisbon](https://souwerop-lab.github.io/pulpa/about.html)
+- [Build your own smoothie bowl | Pulpa Lisbon](https://souwerop-lab.github.io/pulpa/build.html)
+- [Pulpa Club: every eighth bowl is free](https://souwerop-lab.github.io/pulpa/club.html)
+- [Beet Bloom: Beetroot, apple, lemon | Pulpa Lisbon](https://souwerop-lab.github.io/pulpa/dish-beet.html)
+- [Blue Hour Bowl: Blueberry, banana, almond, hemp | Pulpa Lisbon](https://souwerop-lab.github.io/pulpa/dish-blue.html)
+- [Mango Chia Pudding: Chia, coconut milk, mango | Pulpa Lisbon](https://souwerop-lab.github.io/pulpa/dish-chia.html)
+- [Green Reset: Cucumber, apple, spinach, lime | Pulpa Lisbon](https://souwerop-lab.github.io/pulpa/dish-green.html)
+- [Kiwi Glow Bowl: Kiwi, spinach, pineapple, pumpkin seed | Pulpa Lisbon](https://souwerop-lab.github.io/pulpa/dish-kiwi.html)
+- [Melon Mint: Watermelon, mint, lime | Pulpa Lisbon](https://souwerop-lab.github.io/pulpa/dish-melon.html)
+- [Blueberry Oats Jar: Overnight oats, Greek yogurt, compote | Pulpa Lisbon](https://souwerop-lab.github.io/pulpa/dish-oats.html)
+- [Pineapple Ginger: Pineapple, ginger, turmeric | Pulpa Lisbon](https://souwerop-lab.github.io/pulpa/dish-pine.html)
+- [Ruby Bowl: Raspberry, acai, banana, granola | Pulpa Lisbon](https://souwerop-lab.github.io/pulpa/dish-ruby.html)
+- [Rye Avocado Toast: Avocado, soft egg, radish, sesame | Pulpa Lisbon](https://souwerop-lab.github.io/pulpa/dish-toast.html)
+- [Privacy, cookies and terms | Pulpa (demo)](https://souwerop-lab.github.io/pulpa/legal.html)
+- [Menu: smoothie bowls, juice and breakfast | Pulpa Lisbon](https://souwerop-lab.github.io/pulpa/menu.html)
+- [Order takeaway | Pulpa Lisbon](https://souwerop-lab.github.io/pulpa/order.html)
+- [Visit Pulpa in Lisbon: hours, map and table booking](https://souwerop-lab.github.io/pulpa/visit.html)

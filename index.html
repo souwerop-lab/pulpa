@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en" class="pre home">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Pulpa: smoothie bowls, juice and breakfast in Lisbon</title>
+<meta name="theme-color" content="#B8456B">
+<!--seo-->
+<meta name="description" content="Demo project: Pulpa, a fictional healthy-food cafe in Lisbon. Build your own smoothie bowl, order takeaway and book a breakfast table. The company is fictional.">
+<link rel="canonical" href="https://souwerop-lab.github.io/pulpa/">
+<meta property="og:url" content="https://souwerop-lab.github.io/pulpa/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="en_US">
+<meta property="og:site_name" content="Pulpa">
+<meta property="og:title" content="Pulpa — smoothie bowls, cold-pressed juice and breakfast in Lisbon">
+<meta property="og:description" content="Demo project: Pulpa, a fictional healthy-food cafe in Lisbon. Build your own smoothie bowl, order takeaway and book a breakfast table. The company is fictional.">
+<meta property="og:image" content="https://souwerop-lab.github.io/pulpa/assets/og.jpg">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#B8456B">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"CafeOrCoffeeShop","@id":"https://souwerop-lab.github.io/pulpa/#org","name":"Pulpa","legalName":"Pulpa Bowl Bar (fictional)","url":"https://souwerop-lab.github.io/pulpa/index.html","logo":"https://souwerop-lab.github.io/pulpa/favicon.svg","description":"Fictional demo cafe in Lisbon serving smoothie bowls, cold-pressed juice and breakfast.","image":"https://souwerop-lab.github.io/pulpa/assets/og.jpg","telephone":"+351 210 000 000","email":"hello@pulpa.example","address":{"@type":"PostalAddress","streetAddress":"Rua das Flores 28","addressLocality":"Lisbon","addressRegion":"Lisboa","postalCode":"1200-195","addressCountry":"PT"},"areaServed":["Lisbon","Chiado"],"priceRange":"€€","openingHours":["Mo-Fr 07:30-17:00","Sa-Su 08:30-16:00"],"hasOfferCatalog":{"@type":"OfferCatalog","name":"Services","itemListElement":[{"@type":"Offer","itemOffered":{"@type":"Service","name":"Smoothie bowl","description":"Raspberry, kiwi or blueberry base with fresh fruit and granola."},"price":9.5,"priceCurrency":"EUR"},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Build your own bowl","description":"Pick a base and up to six toppings; the picture and price update."},"price":8.9,"priceCurrency":"EUR"},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Cold-pressed juice","description":"330 ml bottles, pressed every morning."},"price":4.8,"priceCurrency":"EUR"}]}}]}</script>
+<!--/seo-->
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preload" href="assets/fonts/leaguegothic.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/manrope.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/img/hero-ruby.webp" as="image">
+<link rel="stylesheet" href="assets/hero.css?v=mxm4ga6a">
+<noscript><style>.pre *{opacity:1!important}.bowl{visibility:visible}.bowl:not(.on){visibility:hidden}</style></noscript>
+</head>
+<body data-page="index">
+<a class="skip" href="#main">Skip to content</a>
+<main class="hero" id="main">
+  <div class="bg" id="bgA" style="--bc:#B8456B"></div><div class="bg" id="bgB" style="--bc:#B8456B"></div>
+  <header class="top">
+  <a class="logo" href="index.html" aria-label="Pulpa home"><svg viewBox="0 0 170 82" aria-hidden="true"><g stroke="#fff" stroke-width="3.2" stroke-linecap="round"><path d="M18 22 L11 15M33 13 L31 4M52 12 L56 3M70 17 L78 10M108 72 L101 79M128 70 L131 79M147 64 L155 70"/></g><text x="4" y="58" transform="rotate(-5 80 50)" font-family="Kaushan Script,cursive" font-size="40" fill="#fff">Pulpa</text></svg></a>
+  <nav class="links" aria-label="Main"><a href="index.html" aria-current="page">Home</a><a href="menu.html">Menu</a><a href="about.html">Story</a><a href="visit.html">Visit</a><a href="build.html">Build</a></nav>
+  <div class="icons"><a class="ic user" href="club.html" aria-label="Pulpa Club"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4.5 20c1.2-3.6 4-5.5 7.5-5.5s6.3 1.9 7.5 5.5"/></svg></a><a class="ic cart" href="order.html" aria-label="Order, 0 items" data-cart><svg viewBox="0 0 24 24"><path d="M3.5 9h17l-1.6 10.2a1.5 1.5 0 0 1-1.5 1.3H6.6a1.5 1.5 0 0 1-1.5-1.3z"/><path d="M8 9l2.5-5M16 9l-2.5-5M9 13v4M12 13v4M15 13v4"/></svg><span class="badge" data-badge hidden>0</span></a></div>
+  </header>
+  <div class="stage">
+    <div class="bloom" id="bloom"></div>
+    <div class="frame" id="frame">
+      <p class="w w1" id="w1" aria-hidden="true"><i>Fresh</i></p>
+      <div class="prods"><div class="bowl small on" data-s="0" role="img" aria-label="Raspberry acai bowl"><i></i></div><div class="bowl big on" data-s="0" role="img" aria-label="Raspberry acai bowl"><i></i></div><div class="bowl small" data-s="1" role="img" aria-label="Kiwi spinach bowl"><i></i></div><div class="bowl big" data-s="1" role="img" aria-label="Kiwi spinach bowl"><i></i></div><div class="bowl small" data-s="2" role="img" aria-label="Blueberry banana bowl"><i></i></div><div class="bowl big" data-s="2" role="img" aria-label="Blueberry banana bowl"><i></i></div></div>
+      <p class="w w2" id="w2" aria-hidden="true"><i>Bowl</i></p>
+    </div>
+  </div>
+  <div class="lower">
+    <p class="para">Whole fruit, blended to order. Bowls from €9.50, or build your own from €8.90. Ready in ten minutes, Rua das Flores, Chiado.</p>
+    <div class="info">
+      <a class="back" href="menu.html">Full menu</a>
+      <h1 class="name"><span>Ruby Bowl /</span><span>Raspberry Acai</span></h1>
+      <p class="spec">Raspberry + Acai + Banana + Granola</p>
+      <ul class="pills"><li class="pill">Vegan</li><li class="pill">Fresh fruit</li></ul>
+    </div>
+    <div class="buy">
+      <p class="price">€9.50</p>
+      <div class="step"><button class="sb" id="minus" type="button" aria-label="Fewer"><svg viewBox="0 0 16 16"><path d="M4 8h8"/></svg></button><span class="qty" id="qty" aria-live="polite">1</span><button class="sb" id="plus" type="button" aria-label="More"><svg viewBox="0 0 16 16"><path d="M4 8h8M8 4v8"/></svg></button></div>
+      <button class="cta" type="button">Order now</button>
+    </div>
+    <div class="dots" role="group" aria-label="Choose a bowl"><button class="pp" type="button" aria-label="Pause slideshow" aria-pressed="false"><svg viewBox="0 0 16 16"><path class="a" d="M5 3v10M11 3v10"/><path class="b" d="M5 3l8 5-8 5z"/></svg></button><button type="button" aria-label="Ruby bowl"></button><button type="button" aria-label="Kiwi bowl"></button><button type="button" aria-label="Blue bowl"></button></div>
+    <p class="demo">Demo project. The company is fictional. <a href="legal.html#privacy">Privacy</a><a href="legal.html#terms">Terms</a><a href="legal.html#cookies">Cookies</a><button class="linkbtn" type="button" data-consent-open>Cookie settings</button></p>
+  </div>
+</main>
+<section class="sr" aria-label="About Pulpa">
+  <h2>Pulpa, smoothie bowls and juice in Lisbon</h2>
+  <p>Pulpa is a fictional healthy-food cafe at Rua das Flores 28, 1200-195 Lisbon, Portugal. Open Monday – Friday 07:30 – 17:00, Saturday – Sunday 08:30 – 16:00. Phone +351 210 000 000, email hello@pulpa.example.</p>
+  <ul><li><a href="dish-ruby.html">Ruby Bowl</a>: Raspberry, acai, banana, granola, €9.50</li><li><a href="dish-kiwi.html">Kiwi Glow Bowl</a>: Kiwi, spinach, pineapple, pumpkin seed, €9.90</li><li><a href="dish-blue.html">Blue Hour Bowl</a>: Blueberry, banana, almond, hemp, €10.50</li><li><a href="dish-green.html">Green Reset</a>: Cucumber, apple, spinach, lime, €4.80</li><li><a href="dish-beet.html">Beet Bloom</a>: Beetroot, apple, lemon, €4.80</li><li><a href="dish-pine.html">Pineapple Ginger</a>: Pineapple, ginger, turmeric, €4.50</li><li><a href="dish-melon.html">Melon Mint</a>: Watermelon, mint, lime, €4.50</li><li><a href="dish-toast.html">Rye Avocado Toast</a>: Avocado, soft egg, radish, sesame, €8.20</li><li><a href="dish-oats.html">Blueberry Oats Jar</a>: Overnight oats, Greek yogurt, compote, €6.90</li><li><a href="dish-chia.html">Mango Chia Pudding</a>: Chia, coconut milk, mango, €6.50</li></ul>
+  <p><a href="build.html">Build your own bowl</a>, <a href="order.html">order takeaway</a>, <a href="visit.html#book">book a table</a>, <a href="about.html">our story</a>.</p>
+</section>
+<div class="consent" role="dialog" aria-labelledby="consent-t" data-consent-bar hidden><p id="consent-t"><strong>Cookies.</strong> The site works without them. Maps and other embedded content come from Google and set their own cookies. <a href="legal.html#cookies">Details</a></p><div class="consent-b"><button class="btn ghost sm" type="button" data-consent="necessary">Necessary only</button><button class="btn sm" type="button" data-consent="all">Accept all</button></div></div>
+<script src="assets/site.js?v=mxm4ga6a" defer></script>
+<script src="assets/hero.js?v=mxm4ga6a" defer></script>
+</body>
+</html>
